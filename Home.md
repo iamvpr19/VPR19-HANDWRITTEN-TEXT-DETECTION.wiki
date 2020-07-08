@@ -1,0 +1,1 @@
+Welcome to the VPR19-HANDWRITTEN-TEXT-DETECTION wiki!
